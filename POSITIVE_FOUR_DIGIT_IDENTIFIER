@@ -1,0 +1,22 @@
+# ==========================================================================================================================================
+''' ..................................... " POSITIVE FOUR DIGIT INTEGER IDENTIFIER " ..................................................... '''
+
+''' In this programm we will take input from user (integer) and then the written code will judge whether the number
+ is of four digits or not .'''
+
+''' ----> if number is of four digits ----> output ---> "The number is of four digit " '''
+''' ---> if number is smaller than four digits ----> output ----> " The number is smaller than four digit " '''
+''' ---> if number is greater than four digits ----> output ----> " The number is greater than four digit " '''
+
+# ==========================================================================================================================================
+
+# Lets take the input from the user.
+number = int(input("Enter the number : "))
+if number > 999 and number <= 9999 :
+    print(" The number is of four digit .")
+elif number >= 0 <= 999 :
+    print("The number is smaller than four digit .")
+elif number > 9999 :
+    print(" The number is greater than four digits .")
+else :
+    print(" Invalid input! please enter positive integer :")
